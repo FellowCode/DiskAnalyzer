@@ -1,0 +1,4 @@
+flet
+openpyxl
+pywin32
+pycryptodome
